@@ -1,0 +1,49 @@
+## 記述の際の参考URL
+
+* device: https://github.com/puppeteer/puppeteer/blob/main/src/common/DeviceDescriptors.ts
+* config: https://www.deque.com/axe/core-documentation/api-documentation/#api-name-axeconfigure
+* context: https://www.deque.com/axe/core-documentation/api-documentation/#context-parameter
+* options: https://www.deque.com/axe/core-documentation/api-documentation/#user-content-options-parameter
+
+## 全ての設定を記述した例
+
+```js
+// Attention
+// Do not write context when you do not change the setting. An error will occur.
+
+// If change report language.
+// If you want English, set `locale: null`.
+const AXE_LOCALE = require('axe-core/locales/ko.json');
+
+module.exports = {
+    device: "iPhone 11",
+    config: {
+        locale: AXE_LOCALE,
+    },
+    context: {
+        include: [['.article-body']],
+    },
+    options: {
+        resultTypes: ['violations'],
+    },
+};
+```
+
+## 任意のデバイスを設定する場合
+
+```js
+module.exports = {
+    device: {
+        name: "iPhone SE landscape",
+        userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 10_3_1 like Mac OS X) AppleWebKit/603.1.30 (KHTML, like Gecko) Version/10.0 Mobile/14E304 Safari/602.1",
+        viewport: {
+            width: 568,
+            height: 320,
+            deviceScaleFactor: 2,
+            isMobile: true,
+            hasTouch: true,
+            isLandscape: true
+        }
+    },
+};
+```
