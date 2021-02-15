@@ -1,3 +1,5 @@
+`axe-runner.config.js`のサンプルです。変更したい内容のみ記述してください。
+
 ## 記述の際の参考URL
 
 * device: https://github.com/puppeteer/puppeteer/blob/main/src/common/DeviceDescriptors.ts
@@ -13,7 +15,7 @@
 
 // If change report language.
 // If you want English, set `locale: null`.
-const AXE_LOCALE = require('axe-core/locales/ko.json');
+const AXE_LOCALE = require('axe-core/locales/ja.json');
 
 module.exports = {
     device: "iPhone 11",
@@ -44,6 +46,18 @@ module.exports = {
             hasTouch: true,
             isLandscape: true
         }
+    },
+};
+```
+
+## Change report language
+
+```js
+const AXE_LOCALE = require('axe-core/locales/ko.json');
+
+module.exports = {
+    config: {
+        locale: AXE_LOCALE,
     },
 };
 ```
