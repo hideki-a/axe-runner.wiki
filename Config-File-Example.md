@@ -26,6 +26,7 @@ module.exports = {
         include: [['.article-body']],
     },
     options: {
+        runOnly: ['wcag2a', 'wcag21a'],
         resultTypes: ['violations'],
     },
 };
