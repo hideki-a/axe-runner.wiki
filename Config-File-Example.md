@@ -1,5 +1,5 @@
 `axe-runner.config.js`のサンプルです。変更したい内容のみ記述してください。  
-`axe-runner.config.js`を用意しない場合は、Google Chrome拡張を使用した場合とほぼ同じ結果が日本語で出力されます。
+**`axe-runner.config.js`を用意しない場合は、Google Chrome拡張を使用した場合とほぼ同じ結果が日本語で出力されます。**
 
 ## 記述の際の参考URL
 
@@ -8,7 +8,9 @@
 * context: https://www.deque.com/axe/core-documentation/api-documentation/#context-parameter
 * options: https://www.deque.com/axe/core-documentation/api-documentation/#user-content-options-parameter
 
-## 全ての設定を記述した例
+## `device`, `config`, `context`, `options`の4設定を記述した例
+
+あくまでもサンプルです。変更したい内容のみ記述してください。
 
 ```js
 // Attention
