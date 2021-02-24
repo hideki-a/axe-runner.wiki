@@ -32,6 +32,7 @@ module.exports = {
         runOnly: ['wcag2a', 'wcag21a'],
         resultTypes: ['violations'],
     },
+    interval: 1,
 };
 ```
 
