@@ -8,7 +8,7 @@
 * context: https://www.deque.com/axe/core-documentation/api-documentation/#context-parameter
 * options: https://www.deque.com/axe/core-documentation/api-documentation/#user-content-options-parameter
 
-## `device`, `config`, `context`, `options`の4設定を記述した例
+## 記述例
 
 あくまでもサンプルです。変更したい内容のみ記述してください。
 
@@ -33,6 +33,9 @@ module.exports = {
         resultTypes: ['violations'],
     },
     interval: 1,
+    navigateOptions: {
+        waitUntil: 'networkidle0',
+    },
 };
 ```
 
@@ -59,6 +62,12 @@ module.exports = {
     },
 };
 ```
+
+## ページ読み込み時のオプション
+
+ページを読みこむ際のオプションを`navigateOptions`で指定可能です。  
+詳細はPuppeteerの[goto()](https://pptr.dev/#?product=Puppeteer&version=v9.0.0&show=api-pagegotourl-options)を参照してください。  
+`waitUntil`はデフォルトでは`load`ですが、`networkidle0`を指定してネットワーク接続がなくなるまで待機させることもできます。この設定により、出力される結果も若干変わります。
 
 ## Change report language
 
