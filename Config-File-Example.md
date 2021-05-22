@@ -16,14 +16,11 @@
 // Attention
 // Do not write context when you do not change the setting. An error will occur.
 
-// If change report language.
-// If you want English, set `locale: null`.
-const AXE_LOCALE = require('axe-core/locales/ja.json');
-
+// The locale choices are: en, da, de, es, eu, fr, ja, ko, nl, pl, pt_BR.
 module.exports = {
     device: "iPhone 11",
     config: {
-        locale: AXE_LOCALE,
+        locale: 'en',
     },
     context: {
         include: [['.article-body']],
@@ -71,12 +68,12 @@ module.exports = {
 
 ## Change report language
 
-```js
-const AXE_LOCALE = require('axe-core/locales/ko.json');
+The locale choices are: en, da, de, es, eu, fr, ja, ko, nl, pl, pt_BR.
 
+```js
 module.exports = {
     config: {
-        locale: AXE_LOCALE,
+        locale: 'en',
     },
 };
 ```
